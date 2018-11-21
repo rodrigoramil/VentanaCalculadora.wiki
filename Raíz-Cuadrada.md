@@ -1,9 +1,9 @@
 # **RAÍZ CUADRADA** de un número en la aplicación Calculadora:
 
 **Pasos** a seguir:
-Colocaremos el número que deseamos calcular la raíz cuadrada a continuación de Número 1 o de Número 2.
-Pulsamos el botón correspondiente a la raíz cuadrada, que cambiará de color cuando pongamos el ratón encima.
-En la zona inferior de la ventana observaremos la operación realizada y por último el resultado de ésta.
+1. Colocaremos el número que deseamos calcular la raíz cuadrada a continuación de Número 1 o de Número 2.
+2. Pulsamos el botón correspondiente a la raíz cuadrada, que cambiará de color cuando pongamos el ratón encima.
+3. En la zona inferior de la ventana observaremos la operación realizada y por último el resultado de ésta.
 
 **Ejemplo** del funcionamiento descrito:
 
