@@ -4,7 +4,9 @@ la cual tiene el siguiente aspecto cuando la iniciamos:
 ![](https://github.com/RodrigoRramil/VentanaCalculadora/blob/master/00_imgCalculadora.PNG)
 
 **Índice**
+
 Funcionamiento de los botones:
+
 [Suma](https://github.com/RodrigoRramil/VentanaCalculadora/wiki/Suma)
 
 [Resta](https://github.com/RodrigoRramil/VentanaCalculadora/wiki/Resta)
