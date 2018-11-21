@@ -15,4 +15,4 @@ nos solicita qie introduzcamos una contraseña.
 ![](https://github.com/RodrigoRramil/VentanaCalculadora/blob/master/09_imgCalculadora.PNG)
 
 Nos aparece en la zona inferior, la operación raíz cúbica de 9
-y el resultado de ésta " 2.080083823051904".
+y el resultado de ésta "2.080083823051904".
