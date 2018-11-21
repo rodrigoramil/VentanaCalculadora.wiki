@@ -1,10 +1,10 @@
 # **DIVISIÓN** de dos números en la aplicación Calculadora:
 
 **Pasos** a seguir:
-Colocaremos el primer número que deseamos dividir a continuación de Número 1.
-Colocaremos el segundo número que deseamos dividir a continuación de Número 2.
-Pulsamos el botón " ÷ " que cambiará de color cuando pongamos el ratón encima.
-En la zona inferior de la ventana observaremos la operación realizada y por último el resultado de ésta.
+1. Colocaremos el primer número que deseamos dividir a continuación de Número 1.
+2. Colocaremos el segundo número que deseamos dividir a continuación de Número 2.
+3. Pulsamos el botón " ÷ " que cambiará de color cuando pongamos el ratón encima.
+4. En la zona inferior de la ventana observaremos la operación realizada y por último el resultado de ésta.
 
 **Ejemplo** del funcionamiento descrito:
 
