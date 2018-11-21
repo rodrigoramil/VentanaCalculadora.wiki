@@ -3,7 +3,7 @@
 ¿Que pasaría si...?
 Introducimos algún número demasiado grande e intentamos operar con él:
 
-Aparecerá un mensaje, donde normalmente se encuentran indicadas las operaciones, diciéndonos que el número es demasiado grande.
+Aparecerá un mensaje, donde normalmente se encuentran indicadas las operaciones, diciéndonos que el **número es demasiado grande**.
 
 **Ejemplo:**
 
