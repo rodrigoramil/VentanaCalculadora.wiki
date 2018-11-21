@@ -1,0 +1,15 @@
+# **RESTA** de dos números en la aplicación Calculadora:
+
+**Pasos** a seguir:
+Colocaremos el primer número que deseamos restar a continuación de Número 1.
+Colocaremos el segundo número que deseamos restar a continuación de Número 2.
+Pulsamos el botón " - " que cambiará de color cuando pongamos el ratón encima.
+En la zona inferior de la ventana observaremos la operación realizada y por último el resultado de ésta.
+
+**Ejemplo** del funcionamiento descrito:
+
+![](https://github.com/RodrigoRramil/VentanaCalculadora/blob/master/02_imgCalculadora.PNG)
+
+
+En esta ocasión introducimos como primer número el 7 y como segundo número el 5.
+Observamos que tras pulsar el botón "-" , aparece en la zona inferior, la operación "7 - 5 =" y el resultado de ésta " 2.0".
