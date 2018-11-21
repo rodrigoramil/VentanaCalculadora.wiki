@@ -7,6 +7,7 @@
 4. En la zona inferior de la ventana observaremos la operación realizada y por último el resultado de ésta.
 
 **Ejemplo** del funcionamiento descrito:
+
 ![](https://github.com/RodrigoRramil/VentanaCalculadora/blob/master/01_imgCalculadora.PNG)
 
 En esta ocasión introducimos como primer número el 7 y como segundo número el 5.
