@@ -6,5 +6,5 @@
 1. Nos pedirá una contraseña que debemos de introducir y pulsar Aceptar.
 
 **Ejemplo** del funcionamiento descrito:
-
+![](https://github.com/RodrigoRramil/VentanaCalculadora/blob/master/08_imgCalculadora.PNG)
 ![](https://github.com/RodrigoRramil/VentanaCalculadora/blob/master/09_imgCalculadora.PNG)
