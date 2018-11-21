@@ -3,6 +3,8 @@ la cual tiene el siguiente aspecto cuando la iniciamos:
 
 ![](https://github.com/RodrigoRramil/VentanaCalculadora/blob/master/00_imgCalculadora.PNG)
 
+**Índice**
+Funcionamiento de los botones:
 [Suma](https://github.com/RodrigoRramil/VentanaCalculadora/wiki/Suma)
 
 [Resta](https://github.com/RodrigoRramil/VentanaCalculadora/wiki/Resta)
@@ -18,6 +20,8 @@ la cual tiene el siguiente aspecto cuando la iniciamos:
 [Botón Continuar](https://github.com/RodrigoRramil/VentanaCalculadora/wiki/Botón-Continuar)
 
 [Botón Borrar](https://github.com/RodrigoRramil/VentanaCalculadora/wiki/Botón-Borrar)
+
+Excepciones:
 
 [División entre cero](https://github.com/RodrigoRramil/VentanaCalculadora/wiki/División-entre-cero)
 
