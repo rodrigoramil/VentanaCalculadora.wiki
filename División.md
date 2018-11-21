@@ -14,3 +14,14 @@
 
 En esta ocasión introducimos como primer número el 7 y como segundo número el 5.
 Observamos que tras pulsar el botón " ÷ " , aparece en la zona inferior, la operación "7 ÷ 5 =" y el resultado de ésta " 1.4".
+
+# División entre cero.
+
+¿Que pasaría si...?
+Introducimos un cero en Número 1 o Número 2, al realizar una división:
+
+Aparecerá un mensaje, donde normalmente se encuentran indicadas las operaciones, diciéndonos que no se puede dividir entre cero.
+
+**Ejemplo:**
+
+![](https://github.com/RodrigoRramil/VentanaCalculadora/blob/master/05_imgCalculadora.PNG)
