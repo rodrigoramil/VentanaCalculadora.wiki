@@ -4,7 +4,7 @@
 ¿Que pasaría si...?
 Introducimos un cero en Número 1 o Número 2, al realizar una división:
 
-Aparecerá un mensaje, donde normalmente se encuentran indicadas las operaciones, diciéndonos que no se puede dividir entre cero.
+Aparecerá un mensaje, donde normalmente se encuentran indicadas las operaciones, diciéndonos que no se puede **dividir entre cero**.
 
 **Ejemplo:**
 
