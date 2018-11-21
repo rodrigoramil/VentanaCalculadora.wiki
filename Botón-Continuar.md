@@ -18,3 +18,5 @@ Se observa que tras pulsar el botón CONTINUAR, el resultado se coloca en Númer
 ![](https://github.com/RodrigoRramil/VentanaCalculadora/blob/master/12_imgCalculadora.PNG)
 
 Introducimos el número 8 en Número 2 y calculamos la suma con el resultado obtenido anteriormente, que se encuentra en Número 1, siendo antes borrado el exceso de decimales.
+
+[Home](https://github.com/RodrigoRramil/VentanaCalculadora/wiki)
